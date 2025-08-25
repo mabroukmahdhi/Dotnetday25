@@ -1,3 +1,8 @@
+// ---------------------------------------------------------------
+// Copyright (c) Mabrouk Mahdhi. All rights reserved.
+// Made with love for .NET Day Switzerland 2025.
+// ---------------------------------------------------------------
+
 using System;
 using DotnetDay.Models.Foundations.Attendees;
 using DotnetDay.Models.Foundations.Attendees.Exceptions;
@@ -15,8 +20,8 @@ namespace DotnetDay.Services.Foundations.Attendees
 
                 // TODO: Add any other required validation rules
 
-                (Rule: IsInvalid(attendee.CreatedDate), Parameter: nameof(Attendee.CreatedDate)), 
-                (Rule: IsInvalid(attendee.UpdatedDate), Parameter: nameof(Attendee.UpdatedDate)), 
+                (Rule: IsInvalid(attendee.CreatedDate), Parameter: nameof(Attendee.CreatedDate)),
+                (Rule: IsInvalid(attendee.UpdatedDate), Parameter: nameof(Attendee.UpdatedDate)),
 
                 (Rule: IsNotSame(
                     firstDate: attendee.UpdatedDate,
@@ -36,7 +41,7 @@ namespace DotnetDay.Services.Foundations.Attendees
 
                 // TODO: Add any other required validation rules
 
-                (Rule: IsInvalid(attendee.CreatedDate), Parameter: nameof(Attendee.CreatedDate)), 
+                (Rule: IsInvalid(attendee.CreatedDate), Parameter: nameof(Attendee.CreatedDate)),
                 (Rule: IsInvalid(attendee.UpdatedDate), Parameter: nameof(Attendee.UpdatedDate)),
 
                 (Rule: IsSame(
@@ -65,7 +70,7 @@ namespace DotnetDay.Services.Foundations.Attendees
             {
                 throw new NullAttendeeException();
             }
-        } 
+        }
 
         private static dynamic IsInvalid(Guid id) => new
         {

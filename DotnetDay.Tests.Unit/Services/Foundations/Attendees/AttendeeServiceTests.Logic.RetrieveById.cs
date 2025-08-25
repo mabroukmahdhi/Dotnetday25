@@ -1,9 +1,13 @@
+// ---------------------------------------------------------------
+// Copyright (c) Mabrouk Mahdhi. All rights reserved.
+// Made with love for .NET Day Switzerland 2025.
+// ---------------------------------------------------------------
+
 using System.Threading.Tasks;
+using DotnetDay.Models.Foundations.Attendees;
 using FluentAssertions;
 using Force.DeepCloner;
 using Moq;
-using DotnetDay.Models.Foundations.Attendees;
-using Xunit;
 
 namespace DotnetDay.Tests.Unit.Services.Foundations.Attendees
 {

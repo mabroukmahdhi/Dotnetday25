@@ -1,9 +1,14 @@
+// ---------------------------------------------------------------
+// Copyright (c) Mabrouk Mahdhi. All rights reserved.
+// Made with love for .NET Day Switzerland 2025.
+// ---------------------------------------------------------------
+
 using System;
 using System.Linq;
 using System.Threading.Tasks;
+using DotnetDay.Models.Foundations.Attendees;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore.Metadata.Builders;
-using DotnetDay.Models.Foundations.Attendees;
 
 namespace DotnetDay.Brokers.Storages
 {

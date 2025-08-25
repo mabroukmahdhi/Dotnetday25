@@ -1,11 +1,16 @@
+// ---------------------------------------------------------------
+// Copyright (c) Mabrouk Mahdhi. All rights reserved.
+// Made with love for .NET Day Switzerland 2025.
+// ---------------------------------------------------------------
+
 using System;
 using System.Linq;
 using System.Threading.Tasks;
+using DotnetDay.Models.Foundations.Attendees;
+using DotnetDay.Models.Foundations.Attendees.Exceptions;
 using EFxceptions.Models.Exceptions;
 using Microsoft.Data.SqlClient;
 using Microsoft.EntityFrameworkCore;
-using DotnetDay.Models.Foundations.Attendees;
-using DotnetDay.Models.Foundations.Attendees.Exceptions;
 using Xeptions;
 
 namespace DotnetDay.Services.Foundations.Attendees

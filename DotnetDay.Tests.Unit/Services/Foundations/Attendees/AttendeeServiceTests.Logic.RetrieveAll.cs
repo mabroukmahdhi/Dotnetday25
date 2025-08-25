@@ -1,8 +1,12 @@
+// ---------------------------------------------------------------
+// Copyright (c) Mabrouk Mahdhi. All rights reserved.
+// Made with love for .NET Day Switzerland 2025.
+// ---------------------------------------------------------------
+
 using System.Linq;
+using DotnetDay.Models.Foundations.Attendees;
 using FluentAssertions;
 using Moq;
-using DotnetDay.Models.Foundations.Attendees;
-using Xunit;
 
 namespace DotnetDay.Tests.Unit.Services.Foundations.Attendees
 {

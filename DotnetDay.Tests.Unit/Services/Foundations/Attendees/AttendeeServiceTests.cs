@@ -1,18 +1,21 @@
+// ---------------------------------------------------------------
+// Copyright (c) Mabrouk Mahdhi. All rights reserved.
+// Made with love for .NET Day Switzerland 2025.
+// ---------------------------------------------------------------
+
 using System;
-using System.Collections.Generic;
 using System.Linq;
 using System.Linq.Expressions;
 using System.Runtime.CompilerServices;
-using Microsoft.Data.SqlClient;
-using Moq;
 using DotnetDay.Brokers.DateTimes;
 using DotnetDay.Brokers.Loggings;
 using DotnetDay.Brokers.Storages;
-using DotnetDay.Models.Foundations.Attendees; 
+using DotnetDay.Models.Foundations.Attendees;
 using DotnetDay.Services.Foundations.Attendees;
+using Microsoft.Data.SqlClient;
+using Moq;
 using Tynamix.ObjectFiller;
 using Xeptions;
-using Xunit;
 
 namespace DotnetDay.Tests.Unit.Services.Foundations.Attendees
 {
