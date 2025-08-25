@@ -7,12 +7,6 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
-
-// ---------------------------------------------------------------
-// Copyright (c) Mabrouk Mahdhi. All rights reserved.
-// Made with love for .NET Day Switzerland 2025.
-// ---------------------------------------------------------------
-
 using AutoInject.Attributes.TransientAttributes;
 using DotnetDay.Brokers.DateTimes;
 using DotnetDay.Models.Foundations.Speakers;
@@ -52,7 +46,7 @@ namespace DotnetDay.Services.Views.SpeakerViews
             return MapToSpeakerView(addedSpeaker);
         }
 
-        public async ValueTask<List<SpeakerView>> RetrieveAllSpeakerViews()
+        public async ValueTask<List<SpeakerView>> RetrieveAllSpeakerViewsAsync()
         {
             return this.speakerService.RetrieveAllSpeakers()
                 .Select(MapToSpeakerView)

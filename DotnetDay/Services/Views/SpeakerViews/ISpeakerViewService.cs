@@ -13,7 +13,7 @@ namespace DotnetDay.Services.Views.SpeakerViews
     public interface ISpeakerViewService
     {
         ValueTask<SpeakerView> AddSpeakerViewAsync(SpeakerView speakerView);
-        ValueTask<List<SpeakerView>> RetrieveAllSpeakerViews();
+        ValueTask<List<SpeakerView>> RetrieveAllSpeakerViewsAsync();
         ValueTask<SpeakerView> ModifySpeakerViewAsync(SpeakerView speakerView);
         ValueTask<SpeakerView> RemoveSpeakerByIdAsync(Guid speakerViewId);
     }

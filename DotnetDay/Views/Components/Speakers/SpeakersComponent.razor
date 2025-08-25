@@ -1,3 +1,5 @@
+@using DotnetDay.Extensions
+@using DotnetDay.Models.Views.Speakers
 
 <div class="sp-main">
     <section class="sp-section">
@@ -6,15 +8,18 @@
                 <div class="sp-header-left">
                     <h3 class="sp-title">All Speakers</h3>
                     <div class="sp-input-group">
-                        <input type="text" placeholder="Enter speaker full name..." class="sp-input">
-                        <button class="sp-add-btn">
-                            <i class="fa-solid fa-plus"></i>
-                            Add Speaker
+                        <input type="text"
+                               @bind=@speakerName
+                               placeholder="Enter speaker full name..."
+                               class="sp-input">
+                        <button class="sp-add-btn" @onclick=@(async () => await AddSpeakerAsync())>
+                            <i class=@GetButtonIconClass()></i>
+                            @GetButtonText()
                         </button>
                     </div>
                 </div>
                 <div class="sp-total">
-                    Total: <span>24 speakers</span>
+                    Total: <span>@speakerViews.Count speakers</span>
                 </div>
             </div>
 
@@ -29,90 +34,33 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr class="sp-row">
-                            <td>
-                                <div class="sp-user">
-                                    <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-1.jpg" class="sp-avatar">
-                                    <span>Elena Petrova</span>
-                                </div>
-                            </td>
-                            <td>Jan 15, 2025</td>
-                            <td>Jan 20, 2025</td>
-                            <td>
-                                <div class="sp-actions">
-                                    <button class="sp-btn-edit"><i class="fa-solid fa-edit"></i></button>
-                                    <button class="sp-btn-delete"><i class="fa-solid fa-trash"></i></button>
-                                </div>
-                            </td>
-                        </tr>
+                        @foreach (SpeakerView speakerView in speakerViews)
+                        {
+                            <tr class="sp-row">
+                                <td>
+                                    <div class="sp-user">
+                                        <img src=@GetRandomAvatarUrl() class="sp-avatar">
+                                        <span>@speakerView.FullName</span>
+                                    </div>
+                                </td>
+                                <td>@speakerView.CreatedDate.GetTimeAgo()</td>
+                                <td>@speakerView.UpdatedDate.GetTimeAgo()</td>
+                                <td>
+                                    <div class="sp-actions">
+                                        <button class="sp-btn-edit"
+                                                @onclick=@(async () => await EditSpeakerViewAsync(speakerView))>
+                                            <i class="fa-solid fa-edit"></i>
+                                        </button>
 
-                        <tr class="sp-row">
-                            <td>
-                                <div class="sp-user">
-                                    <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-3.jpg" class="sp-avatar">
-                                    <span>Marcus Schmidt</span>
-                                </div>
-                            </td>
-                            <td>Jan 12, 2025</td>
-                            <td>Jan 18, 2025</td>
-                            <td>
-                                <div class="sp-actions">
-                                    <button class="sp-btn-edit"><i class="fa-solid fa-edit"></i></button>
-                                    <button class="sp-btn-delete"><i class="fa-solid fa-trash"></i></button>
-                                </div>
-                            </td>
-                        </tr>
-
-                        <tr class="sp-row">
-                            <td>
-                                <div class="sp-user">
-                                    <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-4.jpg" class="sp-avatar">
-                                    <span>David Johnson</span>
-                                </div>
-                            </td>
-                            <td>Jan 10, 2025</td>
-                            <td>Jan 16, 2025</td>
-                            <td>
-                                <div class="sp-actions">
-                                    <button class="sp-btn-edit"><i class="fa-solid fa-edit"></i></button>
-                                    <button class="sp-btn-delete"><i class="fa-solid fa-trash"></i></button>
-                                </div>
-                            </td>
-                        </tr>
-
-                        <tr class="sp-row">
-                            <td>
-                                <div class="sp-user">
-                                    <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-5.jpg" class="sp-avatar">
-                                    <span>Sarah Williams</span>
-                                </div>
-                            </td>
-                            <td>Jan 08, 2025</td>
-                            <td>Jan 14, 2025</td>
-                            <td>
-                                <div class="sp-actions">
-                                    <button class="sp-btn-edit"><i class="fa-solid fa-edit"></i></button>
-                                    <button class="sp-btn-delete"><i class="fa-solid fa-trash"></i></button>
-                                </div>
-                            </td>
-                        </tr>
-
-                        <tr class="sp-row">
-                            <td>
-                                <div class="sp-user">
-                                    <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-8.jpg" class="sp-avatar">
-                                    <span>Thomas Mueller</span>
-                                </div>
-                            </td>
-                            <td>Jan 05, 2025</td>
-                            <td>Jan 12, 2025</td>
-                            <td>
-                                <div class="sp-actions">
-                                    <button class="sp-btn-edit"><i class="fa-solid fa-edit"></i></button>
-                                    <button class="sp-btn-delete"><i class="fa-solid fa-trash"></i></button>
-                                </div>
-                            </td>
-                        </tr>
+                                        <button class="sp-btn-delete"
+                                                @onclick=@(async () => await DeleteSpeakerAsync(speakerView.Id))>
+                                            <i class="fa-solid fa-trash"></i>
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                        }
+                         
                     </tbody>
                 </table>
             </div>
