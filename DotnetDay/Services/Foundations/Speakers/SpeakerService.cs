@@ -1,3 +1,8 @@
+// ---------------------------------------------------------------
+// Copyright (c) Mabrouk Mahdhi. All rights reserved.
+// Made with love for .NET Day Switzerland 2025.
+// ---------------------------------------------------------------
+
 using System;
 using System.Linq;
 using System.Threading.Tasks;
@@ -59,7 +64,7 @@ namespace DotnetDay.Services.Foundations.Speakers
                     await this.storageBroker.SelectSpeakerByIdAsync(speaker.Id);
 
                 ValidateStorageSpeaker(maybeSpeaker, speaker.Id);
-                 
+
                 return await this.storageBroker.UpdateSpeakerAsync(speaker);
             });
 

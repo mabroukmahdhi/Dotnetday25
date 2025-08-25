@@ -1,3 +1,8 @@
+// ---------------------------------------------------------------
+// Copyright (c) Mabrouk Mahdhi. All rights reserved.
+// Made with love for .NET Day Switzerland 2025.
+// ---------------------------------------------------------------
+
 using System;
 using DotnetDay.Models.Foundations.Speakers;
 using DotnetDay.Models.Foundations.Speakers.Exceptions;
@@ -15,8 +20,8 @@ namespace DotnetDay.Services.Foundations.Speakers
 
                 // TODO: Add any other required validation rules
 
-                (Rule: IsInvalid(speaker.CreatedDate), Parameter: nameof(Speaker.CreatedDate)), 
-                (Rule: IsInvalid(speaker.UpdatedDate), Parameter: nameof(Speaker.UpdatedDate)), 
+                (Rule: IsInvalid(speaker.CreatedDate), Parameter: nameof(Speaker.CreatedDate)),
+                (Rule: IsInvalid(speaker.UpdatedDate), Parameter: nameof(Speaker.UpdatedDate)),
 
                 (Rule: IsNotSame(
                     firstDate: speaker.UpdatedDate,
@@ -36,7 +41,7 @@ namespace DotnetDay.Services.Foundations.Speakers
 
                 // TODO: Add any other required validation rules
 
-                (Rule: IsInvalid(speaker.CreatedDate), Parameter: nameof(Speaker.CreatedDate)), 
+                (Rule: IsInvalid(speaker.CreatedDate), Parameter: nameof(Speaker.CreatedDate)),
                 (Rule: IsInvalid(speaker.UpdatedDate), Parameter: nameof(Speaker.UpdatedDate)),
 
                 (Rule: IsSame(
@@ -65,7 +70,7 @@ namespace DotnetDay.Services.Foundations.Speakers
             {
                 throw new NullSpeakerException();
             }
-        } 
+        }
 
         private static dynamic IsInvalid(Guid id) => new
         {
