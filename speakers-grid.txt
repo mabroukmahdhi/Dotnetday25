@@ -1,0 +1,304 @@
+
+<div class="sp-main">
+    <section class="sp-section">
+        <div class="sp-card">
+            <div class="sp-header">
+                <div class="sp-header-left">
+                    <h3 class="sp-title">All Speakers</h3>
+                    <div class="sp-input-group">
+                        <input type="text" placeholder="Enter speaker full name..." class="sp-input">
+                        <button class="sp-add-btn">
+                            <i class="fa-solid fa-plus"></i>
+                            Add Speaker
+                        </button>
+                    </div>
+                </div>
+                <div class="sp-total">
+                    Total: <span>24 speakers</span>
+                </div>
+            </div>
+
+            <div class="sp-table-wrapper">
+                <table class="sp-table">
+                    <thead>
+                        <tr>
+                            <th>Full Name</th>
+                            <th>Created Date</th>
+                            <th>Updated Date</th>
+                            <th class="sp-th-center">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="sp-row">
+                            <td>
+                                <div class="sp-user">
+                                    <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-1.jpg" class="sp-avatar">
+                                    <span>Elena Petrova</span>
+                                </div>
+                            </td>
+                            <td>Jan 15, 2025</td>
+                            <td>Jan 20, 2025</td>
+                            <td>
+                                <div class="sp-actions">
+                                    <button class="sp-btn-edit"><i class="fa-solid fa-edit"></i></button>
+                                    <button class="sp-btn-delete"><i class="fa-solid fa-trash"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr class="sp-row">
+                            <td>
+                                <div class="sp-user">
+                                    <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-3.jpg" class="sp-avatar">
+                                    <span>Marcus Schmidt</span>
+                                </div>
+                            </td>
+                            <td>Jan 12, 2025</td>
+                            <td>Jan 18, 2025</td>
+                            <td>
+                                <div class="sp-actions">
+                                    <button class="sp-btn-edit"><i class="fa-solid fa-edit"></i></button>
+                                    <button class="sp-btn-delete"><i class="fa-solid fa-trash"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr class="sp-row">
+                            <td>
+                                <div class="sp-user">
+                                    <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-4.jpg" class="sp-avatar">
+                                    <span>David Johnson</span>
+                                </div>
+                            </td>
+                            <td>Jan 10, 2025</td>
+                            <td>Jan 16, 2025</td>
+                            <td>
+                                <div class="sp-actions">
+                                    <button class="sp-btn-edit"><i class="fa-solid fa-edit"></i></button>
+                                    <button class="sp-btn-delete"><i class="fa-solid fa-trash"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr class="sp-row">
+                            <td>
+                                <div class="sp-user">
+                                    <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-5.jpg" class="sp-avatar">
+                                    <span>Sarah Williams</span>
+                                </div>
+                            </td>
+                            <td>Jan 08, 2025</td>
+                            <td>Jan 14, 2025</td>
+                            <td>
+                                <div class="sp-actions">
+                                    <button class="sp-btn-edit"><i class="fa-solid fa-edit"></i></button>
+                                    <button class="sp-btn-delete"><i class="fa-solid fa-trash"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+
+                        <tr class="sp-row">
+                            <td>
+                                <div class="sp-user">
+                                    <img src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-8.jpg" class="sp-avatar">
+                                    <span>Thomas Mueller</span>
+                                </div>
+                            </td>
+                            <td>Jan 05, 2025</td>
+                            <td>Jan 12, 2025</td>
+                            <td>
+                                <div class="sp-actions">
+                                    <button class="sp-btn-edit"><i class="fa-solid fa-edit"></i></button>
+                                    <button class="sp-btn-delete"><i class="fa-solid fa-trash"></i></button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+</div>
+
+<style>
+    .sp-main {
+        flex: 1;
+        padding: 2rem;
+        background: linear-gradient(to bottom right, #f8fafc, #f1f5f9);
+        overflow-y: auto;
+    }
+
+    .sp-section {
+        margin-bottom: 2rem;
+    }
+
+    .sp-card {
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(6px);
+        padding: 2rem;
+        border-radius: 1rem;
+        border: 1px solid #e2e8f0;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+
+    .sp-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1.5rem;
+    }
+
+    .sp-header-left {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .sp-title {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #0f172a;
+    }
+
+    .sp-input-group {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .sp-input {
+        padding: 0.5rem 1rem;
+        border: 1px solid #cbd5e1;
+        border-radius: 0.75rem;
+        font-size: 0.875rem;
+        width: 20rem;
+        background: white;
+        font-weight: 500;
+        box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+        .sp-input:focus {
+            outline: none;
+            border-color: transparent;
+            box-shadow: 0 0 0 2px #6366f1;
+        }
+
+    .sp-add-btn {
+        padding: 0.5rem 1.5rem;
+        background: #0f172a;
+        color: white;
+        font-size: 0.875rem;
+        font-weight: 600;
+        border-radius: 0.75rem;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        transition: all 0.2s ease-in-out;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+    }
+
+        .sp-add-btn:hover {
+            background: #1e293b;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+    .sp-total {
+        font-size: 0.875rem;
+        color: #64748b;
+        font-weight: 500;
+    }
+
+        .sp-total span {
+            font-weight: 600;
+            color: #0f172a;
+        }
+
+    .sp-table-wrapper {
+        overflow-x: auto;
+    }
+
+    .sp-table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+        .sp-table thead th {
+            text-align: left;
+            padding: 1rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #475569;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+    .sp-th-center {
+        text-align: center;
+    }
+
+    .sp-row td {
+        padding: 1rem;
+        font-size: 0.875rem;
+        color: #475569;
+        font-weight: 500;
+        border-bottom: 1px solid #f1f5f9;
+    }
+
+    .sp-user {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+    }
+
+    .sp-avatar {
+        width: 2.5rem;
+        height: 2.5rem;
+        border-radius: 9999px;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        border: 2px solid white;
+    }
+
+    .sp-user span {
+        font-weight: 600;
+        color: #0f172a;
+    }
+
+    .sp-actions {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+    }
+
+    .sp-btn-edit,
+    .sp-btn-delete {
+        width: 2rem;
+        height: 2rem;
+        border-radius: 0.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.75rem;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        transition: background 0.2s ease;
+    }
+
+    .sp-btn-edit {
+        background: #dbeafe;
+        color: #2563eb;
+    }
+
+        .sp-btn-edit:hover {
+            background: #bfdbfe;
+        }
+
+    .sp-btn-delete {
+        background: #fee2e2;
+        color: #dc2626;
+    }
+
+        .sp-btn-delete:hover {
+            background: #fecaca;
+        }
+</style>
