@@ -1,26 +1,31 @@
-<div class="hd-root">
-    <div class="hd-left">
+@using DotnetDay.Views.Bases
+
+<StyleBase @ref=@ComponentStyleBase
+    Style=@Styles/>
+
+<DivisionBase @ref=@RootDivisionBase CssClass="hd-root">
+    <DivisionBase @ref=@LeftDivisionBase CssClass="hd-left">
         <h2 class="hd-title">Welcome to .NET Day Switzerland</h2>
         <p class="hd-sub">Event management dashboard for 2025.</p>
-    </div>
+    </DivisionBase>
 
-    <div class="hd-right">
-        <button class="hd-bell" title="Notifications">
+    <DivisionBase @ref=@RightDivisionBase CssClass="hd-right">
+        <ButtonBase @ref=@NotificationsButtonBase CssClass="hd-bell">
             <i class="fa-regular fa-bell"></i>
             <span class="hd-dot"></span>
-        </button>
+        </ButtonBase>
 
-        <div class="hd-user">
+        <DivisionBase @ref=@UserDivisionBase CssClass="hd-user">
             <img class="hd-avatar" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-2.jpg" alt="Admin Avatar" />
-            <div class="hd-user-text">
+            <DivisionBase CssClass="hd-user-text">
                 <p class="hd-name">Alex Weber</p>
                 <p class="hd-role">Administrator</p>
-            </div>
-        </div>
-    </div>
-</div>
+            </DivisionBase>
+        </DivisionBase>
+    </DivisionBase>
+</DivisionBase>
 
-<style>
+@* <style>
     .hd-root {
         width: 100%;
         display: flex;
@@ -117,4 +122,4 @@
         color: #6b7280;
         font-size: 11px;
     }
-</style>
+</style> *@

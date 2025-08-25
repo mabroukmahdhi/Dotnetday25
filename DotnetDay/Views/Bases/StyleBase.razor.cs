@@ -3,14 +3,14 @@
 // Made with love for .NET Day Switzerland 2025.
 // ---------------------------------------------------------------
 
-using FluentAssertions;
+using Microsoft.AspNetCore.Components;
+using SharpStyles.Models;
 
-namespace DotnetDay.Tests.Unit
+namespace DotnetDay.Views.Bases
 {
-    public class DeleteMe
+    public partial class StyleBase : ComponentBase
     {
-        [Fact]
-        public void ShouldBeTrue() =>
-            true.Should().BeTrue();
+        [Parameter]
+        public SharpStyle Style { get; set; }
     }
 }
