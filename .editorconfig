@@ -1,0 +1,7 @@
+[*.{cs,vb}]
+guidelines = 120
+
+#### Core EditorConfig Options ####
+
+#Formatting - header template
+file_header_template = ---------------------------------------------------------------\nCopyright (c) Mabrouk Mahdhi. All rights reserved.\nMade with love for .NET Day Switzerland 2025.\n---------------------------------------------------------------
