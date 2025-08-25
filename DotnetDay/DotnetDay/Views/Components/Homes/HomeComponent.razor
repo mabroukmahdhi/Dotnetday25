@@ -1,0 +1,363 @@
+<section class="wc-section">
+    <div class="wc-card">
+        <div class="wc-card-grid">
+            <div class="wc-card-left">
+                <h3 class="wc-hello">Welcome back, Alex!</h3>
+                <p class="wc-desc">
+                    Here's a quick overview of the event status. The conference is on
+                    <span class="wc-badge">26 August 2025</span>.
+                </p>
+                <div class="wc-actions">
+                    <button class="wc-btn wc-btn--primary">Add New Speaker</button>
+                    <button class="wc-btn wc-btn--outline">View Schedule</button>
+                </div>
+            </div>
+            <div class="wc-card-right">
+                <img class="wc-logo" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/bc3e7f94c7-9c14667190baf80db9b1.png"
+                     alt="modern .NET conference logo with purple and blue gradient" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="stats-grid">
+    @* Stat Card *@
+    <div class="stat-card">
+        <div class="stat-head">
+            <h4>Total Speakers</h4>
+            <div class="stat-ico"><i class="fa-solid fa-microphone-lines"></i></div>
+        </div>
+        <p class="stat-value">24</p>
+        <p class="stat-note stat-note--up">+2 submitted proposals</p>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-head">
+            <h4>Attendees Registered</h4>
+            <div class="stat-ico"><i class="fa-solid fa-users"></i></div>
+        </div>
+        <p class="stat-value">312</p>
+        <p class="stat-note stat-note--up">+15 this week</p>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-head">
+            <h4>Tickets Sold</h4>
+            <div class="stat-ico"><i class="fa-solid fa-ticket"></i></div>
+        </div>
+        <p class="stat-value">289 / 400</p>
+        <p class="stat-note">72% capacity</p>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-head">
+            <h4>Total Sponsors</h4>
+            <div class="stat-ico"><i class="fa-solid fa-handshake"></i></div>
+        </div>
+        <p class="stat-value">8</p>
+        <p class="stat-note">2 Platinum, 6 Gold</p>
+    </div>
+</section>
+
+<section class="ra-card">
+    <h3 class="ra-title">Recent Activity</h3>
+
+    <div class="ra-item">
+        <img class="ra-avatar" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-1.jpg" alt="User Avatar" />
+        <div class="ra-body">
+            <p class="ra-text"><strong>Elena Petrova</strong> submitted a new talk proposal: "Advanced Async in .NET".</p>
+            <p class="ra-time">2 hours ago</p>
+        </div>
+    </div>
+
+    <div class="ra-item">
+        <div class="ra-badge ra-badge--amber">
+            <i class="fa-solid fa-ticket"></i>
+        </div>
+        <div class="ra-body">
+            <p class="ra-text">A new <strong>Early Bird Ticket</strong> was purchased by John Doe.</p>
+            <p class="ra-time">5 hours ago</p>
+        </div>
+    </div>
+
+    <div class="ra-item">
+        <img class="ra-avatar" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-3.jpg" alt="User Avatar" />
+        <div class="ra-body">
+            <p class="ra-text"><strong>Marcus Schmidt</strong> confirmed their speaking slot for "Securing Web APIs".</p>
+            <p class="ra-time">Yesterday</p>
+        </div>
+    </div>
+
+    <div class="ra-item">
+        <div class="ra-badge ra-badge--green">
+            <i class="fa-solid fa-handshake"></i>
+        </div>
+        <div class="ra-body">
+            <p class="ra-text"><strong>TechSolutions Inc.</strong> has been added as a Gold Sponsor.</p>
+            <p class="ra-time">2 days ago</p>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Section: Welcome */
+    .wc-section {
+        margin-bottom: 24px;
+    }
+
+    .wc-card {
+        background: rgba(255,255,255,.85);
+        backdrop-filter: blur(8px);
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        padding: 24px;
+        box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    }
+
+    .wc-card-grid {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 24px;
+        align-items: start;
+    }
+
+    .wc-hello {
+        margin: 0 0 8px 0;
+        font-size: 28px;
+        font-weight: 800;
+        color: #0f172a;
+    }
+
+    .wc-desc {
+        margin: 0;
+        color: #334155;
+        font-size: 16px;
+    }
+
+    .wc-badge {
+        display: inline-block;
+        margin-left: 4px;
+        background: #eef2ff;
+        color: #4f46e5;
+        padding: 4px 10px;
+        border-radius: 10px;
+        font-weight: 700;
+    }
+
+    .wc-actions {
+        margin-top: 16px;
+        display: flex;
+        gap: 12px;
+    }
+
+    .wc-btn {
+        appearance: none;
+        border: 1px solid transparent;
+        border-radius: 12px;
+        padding: 10px 16px;
+        font-weight: 700;
+        font-size: 13px;
+        cursor: pointer;
+        transition: transform .06s, background .2s, border-color .2s, color .2s, box-shadow .2s;
+        box-shadow: 0 6px 16px rgba(0,0,0,.08);
+    }
+
+        .wc-btn:active {
+            transform: translateY(1px);
+        }
+
+    .wc-btn--primary {
+        background: #0b1220;
+        color: #fff;
+    }
+
+        .wc-btn--primary:hover {
+            background: #1f2937;
+        }
+
+    .wc-btn--outline {
+        background: #fff;
+        color: #0b1220;
+        border-color: #d1d5db;
+    }
+
+        .wc-btn--outline:hover {
+            background: #f8fafc;
+        }
+
+    .wc-card-right {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .wc-logo {
+        width: 96px;
+        height: 96px;
+        border-radius: 16px;
+        object-fit: cover;
+        box-shadow: 0 8px 18px rgba(0,0,0,.12);
+    }
+
+    /* Stats grid */
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 16px;
+        margin-bottom: 24px;
+    }
+    @@media (max-width: 1024px) {
+        .stats-grid
+
+    {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    }
+    @@media (max-width: 640px) {
+        .stats-grid
+
+    {
+        grid-template-columns: 1fr;
+    }
+
+    }
+
+    .stat-card {
+        background: rgba(255,255,255,.85);
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        padding: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,.08);
+        transition: transform .08s, box-shadow .2s;
+    }
+
+        .stat-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 16px 32px rgba(0,0,0,.10);
+        }
+
+    .stat-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 10px;
+    }
+
+        .stat-head h4 {
+            margin: 0;
+            color: #6b7280;
+            font-size: 12px;
+            letter-spacing: .6px;
+            text-transform: uppercase;
+            font-weight: 800;
+        }
+
+    .stat-ico {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #eef2ff;
+        color: #4f46e5;
+    }
+
+        .stat-ico i {
+            font-size: 18px;
+        }
+
+    .stat-value {
+        margin: 0 0 4px 0;
+        font-size: 32px;
+        font-weight: 800;
+        color: #0f172a;
+    }
+
+    .stat-note {
+        margin: 0;
+        font-size: 12px;
+        color: #6b7280;
+        font-weight: 600;
+    }
+
+    .stat-note--up {
+        color: #059669;
+    }
+
+    /* Recent Activity */
+    .ra-card {
+        background: rgba(255,255,255,.85);
+        border: 1px solid #e5e7eb;
+        border-radius: 16px;
+        padding: 24px;
+        box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    }
+
+    .ra-title {
+        margin: 0 0 16px 0;
+        font-size: 22px;
+        font-weight: 800;
+        color: #0f172a;
+    }
+
+    .ra-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+        padding: 12px;
+        border-radius: 12px;
+        transition: background .15s;
+    }
+
+        .ra-item:hover {
+            background: #f8fafc;
+        }
+
+    .ra-avatar {
+        width: 48px;
+        height: 48px;
+        border-radius: 999px;
+        border: 2px solid #fff;
+        object-fit: cover;
+        box-shadow: 0 2px 6px rgba(0,0,0,.12);
+    }
+
+    .ra-badge {
+        width: 48px;
+        height: 48px;
+        border-radius: 999px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        box-shadow: 0 2px 6px rgba(0,0,0,.12);
+    }
+
+    .ra-badge--amber {
+        background: linear-gradient(135deg, #f59e0b, #d97706);
+    }
+
+    .ra-badge--green {
+        background: linear-gradient(135deg, #10b981, #059669);
+    }
+
+    .ra-body {
+        flex: 1;
+    }
+
+    .ra-text {
+        margin: 0;
+        color: #1f2937;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    .ra-time {
+        margin: 6px 0 0 0;
+        color: #6b7280;
+        font-size: 11px;
+        font-weight: 600;
+    }
+</style>

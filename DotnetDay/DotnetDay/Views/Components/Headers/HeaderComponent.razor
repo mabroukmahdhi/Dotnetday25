@@ -1,0 +1,120 @@
+<div class="hd-root">
+    <div class="hd-left">
+        <h2 class="hd-title">Welcome to .NET Day Switzerland</h2>
+        <p class="hd-sub">Event management dashboard for 2025.</p>
+    </div>
+
+    <div class="hd-right">
+        <button class="hd-bell" title="Notifications">
+            <i class="fa-regular fa-bell"></i>
+            <span class="hd-dot"></span>
+        </button>
+
+        <div class="hd-user">
+            <img class="hd-avatar" src="https://storage.googleapis.com/uxpilot-auth.appspot.com/avatars/avatar-2.jpg" alt="Admin Avatar" />
+            <div class="hd-user-text">
+                <p class="hd-name">Alex Weber</p>
+                <p class="hd-role">Administrator</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+    .hd-root {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .hd-left .hd-title {
+        margin: 0;
+        color: #0f172a;
+        font-size: 24px;
+        font-weight: 800;
+        letter-spacing: .2px;
+    }
+
+    .hd-left .hd-sub {
+        margin: 2px 0 0 0;
+        color: #6b7280;
+        font-size: 13px;
+        font-weight: 600;
+    }
+
+    .hd-right {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+    }
+
+    .hd-bell {
+        position: relative;
+        width: 40px;
+        height: 40px;
+        border-radius: 999px;
+        border: 1px solid #e5e7eb;
+        background: #f3f4f6;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background .2s, transform .06s;
+    }
+
+        .hd-bell:hover {
+            background: #e5e7eb;
+        }
+
+        .hd-bell:active {
+            transform: scale(.98);
+        }
+
+        .hd-bell i {
+            color: #475569;
+        }
+
+    .hd-dot {
+        position: absolute;
+        top: -2px;
+        right: -2px;
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        background: #ef4444;
+        box-shadow: 0 0 0 2px white;
+    }
+
+    .hd-user {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .hd-avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 999px;
+        border: 2px solid #e5e7eb;
+        object-fit: cover;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+
+    .hd-user-text {
+        line-height: 1.1;
+    }
+
+    .hd-name {
+        margin: 0;
+        color: #111827;
+        font-weight: 700;
+        font-size: 14px;
+    }
+
+    .hd-role {
+        margin: 2px 0 0 0;
+        color: #6b7280;
+        font-size: 11px;
+    }
+</style>
