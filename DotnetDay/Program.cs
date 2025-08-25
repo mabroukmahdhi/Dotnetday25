@@ -3,6 +3,7 @@
 // Made with love for .NET Day Switzerland 2025.
 // ---------------------------------------------------------------
 
+using AutoInject;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
@@ -22,6 +23,7 @@ namespace DotnetDay
             });
 
             webApplicationBuilder.Services.AddServerSideBlazor();
+            webApplicationBuilder.Services.UseAutoInjection();
 
             WebApplication webApplication =
                 webApplicationBuilder.Build();

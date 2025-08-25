@@ -1,7 +1,10 @@
-﻿using System;
-using Microsoft.EntityFrameworkCore.Migrations;
+﻿// ---------------------------------------------------------------
+// Copyright (c) Mabrouk Mahdhi. All rights reserved.
+// Made with love for .NET Day Switzerland 2025.
+// ---------------------------------------------------------------
 
-#nullable disable
+using System;
+using Microsoft.EntityFrameworkCore.Migrations;
 
 namespace DotnetDay.Migrations
 {
