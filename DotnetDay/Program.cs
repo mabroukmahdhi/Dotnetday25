@@ -3,10 +3,13 @@
 // Made with love for .NET Day Switzerland 2025.
 // ---------------------------------------------------------------
 
+using System;
 using AutoInject;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
+using Standard.AI.OpenAI.Clients.OpenAIs;
+using Standard.AI.OpenAI.Models.Configurations;
 
 namespace DotnetDay
 {
@@ -24,6 +27,15 @@ namespace DotnetDay
 
             webApplicationBuilder.Services.AddServerSideBlazor();
             webApplicationBuilder.Services.UseAutoInjection();
+
+            var openAIConfigurations = new OpenAIConfigurations
+            {
+                ApiKey = Environment.GetEnvironmentVariable("OpenAiKey"),
+                OrganizationId = Environment.GetEnvironmentVariable("OpenAiOrgKey")
+            };
+
+            webApplicationBuilder.Services.AddSingleton<IOpenAIClient>(client =>
+                new OpenAIClient(openAIConfigurations));
 
             WebApplication webApplication =
                 webApplicationBuilder.Build();

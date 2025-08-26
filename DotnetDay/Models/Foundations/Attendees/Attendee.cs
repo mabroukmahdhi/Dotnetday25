@@ -11,7 +11,7 @@ namespace DotnetDay.Models.Foundations.Attendees
     {
         public Guid Id { get; set; }
 
-        // TODO: Add your properties here. 
+        public string FullName { get; set; }
 
         public DateTimeOffset CreatedDate { get; set; }
         public DateTimeOffset UpdatedDate { get; set; }
