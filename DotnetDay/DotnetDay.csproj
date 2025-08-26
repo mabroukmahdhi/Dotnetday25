@@ -10,7 +10,7 @@
 	<ItemGroup>
 		<PackageReference Include="Campsis.AutoInject" Version="0.2.0" />
 		<PackageReference Include="EFxceptions" Version="1.0.3" />
-		<PackageReference Include="RESTFulSense" Version="3.2.0" />
+		<PackageReference Include="RESTFulSense" Version="2.15.0" />
 		<PackageReference Include="SharpStyles" Version="1.0.2" />
 		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.17">
 			<PrivateAssets>all</PrivateAssets>
@@ -21,7 +21,7 @@
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="Standard.AI.OpenAI" Version="0.6.0" />
+		<PackageReference Include="Standard.AI.OpenAI" Version="0.5.0" />
 	</ItemGroup>
 
 </Project>

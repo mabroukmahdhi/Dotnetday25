@@ -1,70 +1,87 @@
-@using DotnetDay.Extensions
+﻿@using DotnetDay.Extensions
 @using DotnetDay.Models.Foundations.Attendees
 
 <div class="sp-main">
     <section class="sp-section">
-        <div class="sp-card">
-            <div class="sp-header">
-                <div class="sp-header-left">
-                    <h3 class="sp-title">All Attendees</h3>
-                    <div class="sp-input-group">
-                        <input type="text"
-                               @bind=@attendeeName
-                               placeholder="Enter attendee full name..."
-                               class="sp-input">
-                        <button class="sp-add-btn" @onclick=@(async () => { })>
-                            <i class="fa-solid fa-plus"></i>
-                            Select One
-                        </button>
+        @if (string.IsNullOrWhiteSpace(winnerResult) is false)
+        {
+            @foreach (var winner in Winners)
+            {
+                <div class="sp-card" style="margin-bottom: 1rem;">
+                    <div class="sp-header">
+                        <div class="sp-header-left">
+                            <h3 class="sp-title">🎉 Winner Selected! 🎉</h3>
+                        </div>
+                    </div>
+                    <div class="sp-user" style="font-size: 1.25rem;">
+                        <img src=@GetRandomAvatarUrl() class="sp-avatar">
+                        <span>@winner</span>
                     </div>
                 </div>
-                <div class="sp-total">
-                    Total: <span>@attendees.Count attendees</span>
+            }
+        }
+        else
+        {
+            <div class="sp-card">
+                <div class="sp-header">
+                    <div class="sp-header-left">
+                        <h3 class="sp-title">Attendees</h3>
+                        <div class="sp-input-group">
+
+                            <button class="sp-add-btn" @onclick=@(async () => SelectWinnerAsync())>
+                                <i class="fa-solid fa-plus"></i>
+                                Select Winners
+                            </button>
+                        </div>
+                    </div>
+                    <div class="sp-total">
+                        Total: <span>@attendees.Count attendees</span>
+                    </div>
+                </div>
+
+                <div class="sp-table-wrapper">
+                    <table class="sp-table">
+                        <thead>
+                            <tr>
+                                <th>Full Name</th>
+                                <th>Created Date</th>
+                                <th>Updated Date</th>
+                                <th class="sp-th-center">Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (Attendee attendee in attendees)
+                            {
+                                <tr class="sp-row">
+                                    <td>
+                                        <div class="sp-user">
+                                            <img src=@GetRandomAvatarUrl() class="sp-avatar">
+                                            <span>@attendee.FullName</span>
+                                        </div>
+                                    </td>
+                                    <td>@attendee.CreatedDate.GetTimeAgo()</td>
+                                    <td>@attendee.UpdatedDate.GetTimeAgo()</td>
+                                    <td>
+                                        <div class="sp-actions">
+                                            <button class="sp-btn-edit"
+                                                    @onclick=@(async () => { })>
+                                                <i class="fa-solid fa-edit"></i>
+                                            </button>
+
+                                            <button class="sp-btn-delete"
+                                                    @onclick=@(async () => await DeleteAttendeeAsync(attendee.Id))>
+                                                <i class="fa-solid fa-trash"></i>
+                                            </button>
+                                        </div>
+                                    </td>
+                                </tr>
+                            }
+
+                        </tbody>
+                    </table>
                 </div>
             </div>
-
-            <div class="sp-table-wrapper">
-                <table class="sp-table">
-                    <thead>
-                        <tr>
-                            <th>Full Name</th>
-                            <th>Created Date</th>
-                            <th>Updated Date</th>
-                            <th class="sp-th-center">Actions</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        @foreach (Attendee attendee in attendees)
-                        {
-                            <tr class="sp-row">
-                                <td>
-                                    <div class="sp-user">
-                                        <img src=@GetRandomAvatarUrl() class="sp-avatar">
-                                        <span>@attendee.FullName</span>
-                                    </div>
-                                </td>
-                                <td>@attendee.CreatedDate.GetTimeAgo()</td>
-                                <td>@attendee.UpdatedDate.GetTimeAgo()</td>
-                                <td>
-                                    <div class="sp-actions">
-                                        <button class="sp-btn-edit"
-                                                @onclick=@(async () =>  {})>
-                                            <i class="fa-solid fa-edit"></i>
-                                        </button>
-
-                                        <button class="sp-btn-delete"
-                                                @onclick=@(async () => await DeleteAttendeeAsync(attendee.Id))>
-                                            <i class="fa-solid fa-trash"></i>
-                                        </button>
-                                    </div>
-                                </td>
-                            </tr>
-                        }
-                         
-                    </tbody>
-                </table>
-            </div>
-        </div>
+        }
     </section>
 </div>
 

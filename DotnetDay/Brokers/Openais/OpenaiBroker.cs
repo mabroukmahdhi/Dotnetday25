@@ -36,18 +36,17 @@ namespace DotnetDay.Brokers.Openais
             {
                 Request = new ChatCompletionRequest
                 {
-                    Model = "gpt-5",
+                    Model = "gpt-3.5-turbo",
 
                     Messages = new ChatCompletionMessage[]
                     {
                         new ChatCompletionMessage
                         {
                            Content = prompt,
-                            Role = "Event Manager",
+                            Role = "user",
                         }
                     },
-
-                    MaxTokens = maxTokens
+                    MaxTokens = maxTokens,
                 }
             };
         }
